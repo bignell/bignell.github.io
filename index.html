@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Alex Bignell</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Alex Bignell">
+    <meta name="description" content="San Francisco designer/developer/musician">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      @font-face {
+        font-family: "Alegreya Local";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("assets/alegreya-v39-latin-500.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Outfit Local";
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url("assets/outfit-v15-latin-400-700.woff2") format("woff2");
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        display: grid;
+        margin: 0;
+        min-block-size: 100vh;
+        place-items: center;
+        background: #abd3b5;
+        color: #111111;
+        font-family: "Outfit", "Outfit Local", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      main {
+        position: relative;
+        inline-size: 468px;
+        block-size: 176px;
+      }
+
+      svg {
+        position: absolute;
+        left: 0;
+        top: 35px;
+        width: 158px;
+        height: 131px;
+        stroke-dasharray: 0 1118;
+        animation: draw 4s linear alternate-reverse infinite
+      }
+
+      @keyframes draw {
+        to {
+          stroke-dasharray: 1118 0
+        }
+      }
+
+      h1 {
+        position: absolute;
+        left: 180px;
+        top: 0;
+        margin: 0;
+        font-family: "Alegreya", "Alegreya Local", Georgia, serif;
+        font-size: 72px;
+        font-weight: 500;
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      h1 span {
+        display: block;
+      }
+
+      address {
+        position: absolute;
+        left: 186px;
+        top: 155px;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 0;
+        font-size: 19px;
+        font-style: normal;
+        line-height: 1.1;
+        white-space: nowrap;
+      }
+
+      address a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      address a:focus-visible,
+      address a:hover {
+        text-decoration: underline;
+        text-underline-offset: 0.18em;
+      }
+
+      .dot {
+        font-weight: 700;
+      }
+
+      @media (max-width: 640px) {
+        body {
+          padding: 2rem;
+        }
+
+        main {
+          display: grid;
+          align-items: center;
+          align-content: center;
+          gap: 1rem;
+          justify-content: center;
+          justify-items: center;
+          inline-size: 100%;
+          min-block-size: calc(100vh - 4rem);
+          aspect-ratio: auto;
+          text-align: center;
+        }
+
+        svg,
+        h1,
+        address {
+          position: static;
+        }
+
+        svg {
+          width: min(42vw, 8.5rem);
+          height: auto;
+          margin-block-end: 0.4rem;
+        }
+
+        h1 {
+          font-size: clamp(3.5rem, 18vw, 4.5rem);
+        }
+
+        address {
+          flex-wrap: wrap;
+          justify-content: center;
+          font-size: clamp(1rem, 5vw, 1.1875rem);
+          gap: 0.45rem 0.8rem;
+          white-space: normal;
+        }
+      }
+    </style>
+  </head>
+  <body vocab="https://schema.org/" typeof="Person">
+    <main>
+      <svg role="img" aria-label="monogram" viewBox="0 0 160.134 133.279" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M54.812 55.008L54.7896 55.055M54.7896 55.055L33.6986 99.3293L69.8419 81.4326M54.7896 55.055L48.4899 44.0778L9.00662 125.033M54.7896 55.055L64.2129 71.475M92.5061 70.2622L110.876 61.1337M42.1678 82.874L64.2129 71.475M64.2129 71.475L64.2355 71.4633M64.2129 71.475L98.9475 132L141.771 113.022C148.928 107.017 152.029 100.41 149.047 94.5249L131.393 63.6561C130.081 61.494 127.099 60.2929 122.327 60.2929C125.309 57.7706 125.548 54.2873 123.52 49.8432L106.224 19.5749C102.645 13.8095 91.3132 12.3682 85.7068 15.1308L65.9055 24.3794L84.7525 57.2901M86.6611 59.9326L108.49 48.6421M75.9255 92.0025L9.00662 125.033L1.13381 111.341L47.6549 17.7732M98.4703 80.9522L115.17 72.6645C120.299 71.7036 122.924 73.265 124.236 76.0276L133.747 92.6196M158.113 85.1561L141.651 56.4493C138.431 53.6868 135.449 52.6057 132.705 53.2063C134.972 51.2845 135.806 48.1616 133.779 42.6364L114.932 9.72574C109.564 0.47711 89.5239 -1.44468 79.504 4.08047L47.8935 17.6531L104.528 116.461M104.528 116.461L104.554 116.505L129.604 104.014C134.733 101.491 136.999 99.0891 134.494 93.9243L133.747 92.6196M104.528 116.461L111.592 104.014M104.528 116.461L104.435 116.625M133.747 92.6196L111.592 104.014M133.747 92.6196L133.779 92.6031M158.232 85.2762C161.214 91.1617 156.443 98.3684 149.166 104.494M72.2276 35.3096L89.8818 27.142C93.5796 25.5805 95.7268 27.0219 97.516 29.4241L111.711 54.1672C113.023 56.3292 112.904 58.7315 110.876 61.2538M84.8718 57.4102L111.592 104.014" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <h1 property="name">
+        <span>Alex</span>
+        <span>Bignell</span>
+      </h1>
+      <address>
+        <span property="addressLocality">san francisco</span>
+        <span class="dot" aria-hidden="true">&middot;</span>
+        <a property="email" href="mailto:alex@bignell.me">alex@bignell.me</a>
+      </address>
+    </main>
+  </body>
+</html>
